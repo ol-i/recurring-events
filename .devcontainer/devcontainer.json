@@ -1,0 +1,21 @@
+{
+    "name": "Recurring Events (PHP + TypeScript)",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "postCreateCommand": "bash .devcontainer/setup.sh",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "files.eol": "\n",
+                "editor.tabSize": 4,
+                "editor.insertSpaces": true
+            },
+            "extensions": [
+                "bmewburn.vscode-intelephense-client",
+                "editorconfig.editorconfig",
+                "dbaeumer.vscode-eslint"
+            ]
+        }
+    }
+}

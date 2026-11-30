@@ -1,0 +1,37 @@
+{
+  "name": "recurring-events",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Recurring events core (Fowler-style temporal expressions) with a minimal RFC 5545 RRULE adapter",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "typecheck:tests": "tsc -p tsconfig.vitest.json"
+  },
+  "dependencies": {
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/luxon": "^3.7.1",
+    "typescript": "^5.9.2",
+    "vitest": "^4.0.0"
+  }
+}
